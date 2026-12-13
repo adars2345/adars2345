@@ -1,14 +1,8 @@
 <h1 align="center">Hi 👋, I'm Adarsh Saitwal</h1>
 
-<p align="center">
-🎓 BCA Student | Aspiring AI / ML Engineer <br>
-🔭 Working on AI & Python Projects <br>
-🌱 Learning Machine Learning & Data Science <br>
-💬 Ask me about Python, AI Projects, Automation <br>
-📫 Email: saitwaladarsh2004@gmail.com <br>
-🌐 Portfolio: https://adars2345.github.io/adarsh-portfolio/ <br>
-⚡ Building projects daily to become job-ready in AI
-</p>
+<p align="center">Aspiring Data Analyst | Data Science Enthusiast | AI & Generative AI Learner
+I am passionate about data analytics, problem-solving, and building practical AI-powered applications. I enjoy transforming data into meaningful insights and continuously improving my technical skills through hands-on projects.
+
 
 ---
 
