@@ -48,22 +48,6 @@ I am passionate about data analytics, problem-solving, and building practical AI
 
 ---
 
-### 🏆 GitHub Trophies
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=adars2345" />
-</p>
-
----
-
-### 📊 Contribution Graph
-
-<p align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=adars2345&theme=tokyo-night&hide_border=true"/>
-</p>
-
----
-
 ### 👀 Profile Views Counter
 
 <p align="center">
