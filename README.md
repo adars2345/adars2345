@@ -43,7 +43,7 @@ Data Science Intern – Yess Infotech
 
 <p align="center">
 <a href="https://github.com/adars2345">
-<img src="https://img.shields.io/badge/Github-white?style=for-the-badge&logo=github&logoColor=black"/>
+<img src="https://img.shields.io/badge/Github-red?style=for-the-badge&logo=github&logoColor=black"/>
 </a>
 
 <a href="https://www.linkedin.com/in/adarsh-saitwal-a64846348">
