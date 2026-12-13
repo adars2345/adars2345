@@ -5,6 +5,38 @@ I am passionate about data analytics, problem-solving, and building practical AI
 
 
 ---
+### 💼 About Me
+
+- 🔭 Currently gaining practical experience through my Data Science Internship at Yess Infotech.
+- 📊 Interested in Data Analytics, Data Science, and Business Intelligence.
+- 🤖 Exploring Generative AI, LLM applications, RAG, and AI-powered solutions.
+- 🌱 Continuously learning and building real-world projects.
+- 🎯 Career Interests: Data Analyst | Junior Data Scientist | Business Intelligence Analyst.
+
+### 🛠️ Technical Skills
+
+- **Programming:** Python, SQL
+- **Database:** MySQL
+- **Data Analytics:** Microsoft Excel, Power BI, Data Cleaning, Data Visualization
+- **AI & Machine Learning:** Machine Learning, Generative AI, RAG, Prompt Engineering
+- **Libraries & Frameworks:** Pandas, NumPy, Scikit-learn, Streamlit, FAISS
+- **Tools:** Git, GitHub, Jupyter Notebook
+
+- ### 🚀 My Projects
+
+- **Academic RAG Chatbot** – Python, Streamlit, FAISS, Sentence Transformers
+- **Yoga Mudra Pose Prediction** – Python, MediaPipe
+- **MCP Project** – Python, FastMCP
+- **Portfolio Website** – React / TypeScript
+- **Excel Notes and Practicals** – Excel learning and practice
+
+- ### 🎓 Education
+
+BCA in Artificial Intelligence & Data Science
+
+- ### 💼 Internship
+
+Data Science Intern – Yess Infotech
 
 ### 🔗 Connect with me
 
@@ -46,6 +78,8 @@ I am passionate about data analytics, problem-solving, and building practical AI
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=adars2345&layout=compact" />
 </p>
 
+
+
 ---
 
 ### 👀 Profile Views Counter
@@ -57,3 +91,9 @@ I am passionate about data analytics, problem-solving, and building practical AI
 ---
 
 ⭐ From [Adarsh](https://github.com/adars2345)
+### 🤝 Connect With Me
+
+- **LinkedIn:** https://www.linkedin.com/in/adarsh-saitwal-a64846348/
+- **GitHub:** https://github.com/adars2345
+- **Email:** saitwaladarsh2004@gmail.com
+
