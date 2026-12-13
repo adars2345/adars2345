@@ -76,7 +76,7 @@ Data Science Intern – Yess Infotech
 ### 📈 Most Used Languages
 
 <p align="center">
-<img src="https://img.shields.io/badge/Profile_Views-1,000,000-blue?style=for-the-badge"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=adars2345&layout=compact&theme=tokyonight" />
 </p>
 
 
@@ -86,7 +86,7 @@ Data Science Intern – Yess Infotech
 ### 👀 Profile Views Counter
 
 <p align="center">
-<img src="https://komarev.com/ghpvc/?username=adars2345&label=Profile%20Views&color=blue&style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Profile_Views-1,000,000-blue?style=for-the-badge"/>
 </p>
 
 ---
