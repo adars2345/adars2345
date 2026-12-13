@@ -73,6 +73,7 @@ Data Science Intern – Yess Infotech
 <img src="https://img.shields.io/badge/Issues-250-orange?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/Contributions-22,524-red?style=for-the-badge"/>
 </p>
+
 ---
 
 ### 📈 Most Used Languages
