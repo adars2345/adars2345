@@ -1,7 +1,8 @@
-<h1 align="center">Hi 👋, I'm Adarsh Saitwal</h1>
+<h1 align="center"> # Hi 👋, I'm Adarsh Saitwal</h1>
 
-<p align="center">Aspiring Data Analyst | Data Science Enthusiast | AI & Generative AI Learner
-I am passionate about data analytics, problem-solving, and building practical AI-powered applications. I enjoy transforming data into meaningful insights and continuously improving my technical skills through hands-on projects.
+<p align="center">### Aspiring Data Analyst | Data Science Enthusiast | AI & Generative AI Learner
+
+  -I am passionate about data analytics, problem-solving, and building practical AI-powered applications. I enjoy --   transforming data into meaningful insights and continuously improving my technical skills through hands-on projects.
 
 
 ---
