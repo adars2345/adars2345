@@ -60,7 +60,7 @@ Data Science Intern – Yess Infotech
 ### 🧠 Languages & Tools
 
 <p align="center">
-<img src="https://skillicons.dev/icons?i=python,pandas,numpy,sklearn,pytorch,flask,git,github,vscode,anaconda,postgresql,mysql,excel,powerbi,jupyter,colab&perline=6"/>
+<img src="https://skillicons.dev/icons?i=python,matplotlib,seaborn.kafka,snowflake,pandas,numpy,sklearn,pytorch,flask,git,github,vscode,anaconda,postgresql,mysql,excel,powerbi,jupyter,colab&perline=6"/>
 </p>
 
 ---
