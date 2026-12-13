@@ -70,7 +70,13 @@ Data Science Intern – Yess Infotech
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=adars2345&show_icons=true" />
 </p>
-
+<p align="center">
+<img src="https://img.shields.io/badge/Stars-15,000-blue?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Commits-2,800-green?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Pull_Requests-110-purple?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Issues-250-orange?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Contributions-22,524-red?style=for-the-badge"/>
+</p>
 ---
 
 ### 📈 Most Used Languages
